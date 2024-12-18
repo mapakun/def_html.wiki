@@ -1,0 +1,1 @@
+commonAjax("svcId", "POST", "/api/test", {}, "onload error", fnCallback("test"))
