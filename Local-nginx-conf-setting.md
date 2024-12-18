@@ -1,4 +1,5 @@
 `
+
 #user  nobody;
 worker_processes  1;
 
@@ -125,6 +126,7 @@ http {
     #}
 
 }
+
 `
 
 /api proxy set
